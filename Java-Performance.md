@@ -18,7 +18,7 @@ jstat/jmap/jstack/jhat
 
 # Unable to remotely connect to JMX via jvisualvm?
 
-## Use JVM params:
+### Use JVM params:
 
 -Dcom.sun.management.jmxremote
 
