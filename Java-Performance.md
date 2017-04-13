@@ -15,3 +15,19 @@ CAP原理与最终一致性 强一致性 透析: http://www.blogjava.net/hello-y
 jvisualvm
 
 jstat/jmap/jstack/jhat
+
+# Unable to remotely connect to JMX via jvisualvm?
+
+## Use JVM params:
+
+-Dcom.sun.management.jmxremote
+
+-Dcom.sun.management.jmxremote.port=[jmx port]
+
+-Dcom.sun.management.jmxremote.local.only=false
+
+-Dcom.sun.management.jmxremote.authenticate=false
+
+-Dcom.sun.management.jmxremote.ssl=false
+
+-Djava.rmi.server.hostname=[server ip from step 1]
